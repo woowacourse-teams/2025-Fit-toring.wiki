@@ -1,4 +1,29 @@
+# 백엔드 컨벤션 및 협업 규칙
+
+## 1. Import문 설정
+
+- **순서 설정**  
+  IntelliJ > Code Style > Java > Import Layout  
+  `Layout static imports separately` 옵션을 적용하고, 다음 순서로 설정한다:
+  
+- **Wildcard 설정**  
+IntelliJ > Code Style > Java > `Class count to use ...`, `Names count to use ...` 값을 `99`로 설정한다.
+
+## 2. 코드 스타일 파일
+
+- IntelliJ > Code Style > Java > Schema에서 **WootecoStyle**을 선택해 전체 코드 스타일을 일괄 적용한다.
+
+## 3. 패키지 구조
+
+- **도메인 기반 패키지 구조**를 사용한다.
+
+- **이유**  
+계층형 구조는 클래스가 한 디렉토리에 몰리면서 가독성이 떨어진다.  
+도메인 단위 구조는 기능 중심으로 구조화되어 파악이 쉽다.
+
+
 # Java 코드 컨벤션
+- 기본적으로 [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)규칙을 따른다.
 
 ## 주석 작성
 
@@ -8,6 +33,7 @@
 ## final 키워드 사용
 
 - 모든 사용 가능한 인스턴스 필드에 `final` 키워드를 붙인다. (엔티티는 예외로 한다)
+- 인스턴스 필드를 제외한 지역변수, 매개변수는 final 키워드를 필요할시 붙인다.
 
 ## 코드 포맷팅 (wootecoStyle)
 
@@ -42,53 +68,22 @@
 - public 메서드 다음에 해당 메서드에서 사용하는 private 메서드를 배치한다.
 
     ```java
-    public 메서드 1
-        private 메서드 1
+    public 메서드()
+        private 메서드()
 
-    public 메서드 2
+    public 메서드()
     ```
 
 ## 메서드 길이 제한
 
 - 메서드는 20줄을 초과하지 않도록 작성한다.
+- 공백은 제외한다.
+- 개행을 위한 라인 수 는 제외한다.
 
 ## 어노테이션 정렬
 
-- 어노테이션은 느낌 순으로 정렬한다.
-- 뒤섞지 않는다.
-
-## 테스트 코드 컨벤션
-
-- 테스트 클래스에는 `@DisplayName`을 사용한다.
-- 테스트 메서드명은 실제 테스트 대상 메서드명과 동일하게 작성한다.
-- 어투는 `~다.` 형태로 작성한다.
-
-    ```java
-    @DisplayName("베팅 금액이 1원 미만이라면 예외가 발생한다.")
-    @DisplayName("베팅 금액이 1원 이상이라면 예외가 발생하지 않는다.")
-    ```
-
-- 테스트는 `given - when - then` 형식을 따른다.
-
-    ```java
-    @DisplayName("...")
-    @Test
-    void 메서드명() {
-        // given
-
-        // when
-
-        // then
-    }
-    ```
-
-- 순수 자바로 가능한 단위 테스트를 필수로 작성한다.
-
-## 테스트 mock / DB 사용
-
-- 테스트 코드에서 `data.sql`은 사용하지 않는다. 필요한 경우 팀과 논의 후 사용 여부를 결정한다.
-- 테스트 코드에서는 `Assertions.*`에 한해 static import를 허용한다.
-- 프로덕션 코드에서는 static import를 사용하지 않는다.
+- 어노테이션은 중요한 순으로 클래스와 가깝게 배치한다.
+- 뒤섞지 않으며, 일관성을 유지한다.
 
 ## Repository 어노테이션
 
@@ -130,3 +125,34 @@
     ```java
     public Fit() {}
     ```
+
+## 테스트 코드 컨벤션
+
+- 테스트 클래스에는 `@DisplayName`을 사용한다.
+- 테스트 메서드명은 실제 테스트 대상 메서드명과 동일하게 작성한다.
+- 어투는 `~다.` 형태로 작성한다.
+
+    ```java
+    @DisplayName("~이라면 예외가 발생한다.")
+    @DisplayName("~이라면 예외가 발생하지 않는다.")
+    ```
+
+- 테스트는 `given - when - then` 형식을 따른다.
+
+    ```java
+    @DisplayName("...")
+    @Test
+    void 메서드명() {
+        // given
+
+        // when
+
+        // then
+    }
+    ```
+
+## 테스트 mock / DB 사용
+
+- 테스트 코드에서 `data.sql`은 사용하지 않는다. 필요한 경우 팀과 논의 후 사용 여부를 결정한다.
+- 테스트 코드에서는 `Assertions.*`에 한해 `static import`를 허용한다.
+- 프로덕션 코드에서는 `static import`를 사용하지 않는다.
