@@ -1,3 +1,5 @@
+# 프론트엔드 컨벤션 및 협업 규칙
+
 ## 코드 리뷰
 - PR 올라오면 다음날까지 무조건 보고 리뷰 남기기?
 - 최대한 읽는 사람을 생각해서 쓰기. 자세한 내용, 논의하고 싶은 내용 등 적어두기
@@ -51,6 +53,7 @@
     
     - 참고사항
         - https://frontend-fundamentals.com/code-quality/code/examples/code-directory.html
+
 ## 타입스크립트
 
 - interface
