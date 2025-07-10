@@ -1,8 +1,9 @@
 ## 💪 핏토링
 
 - [서비스 소개](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%F0%9F%8F%A0-%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)
-- [팀 컨벤션](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [팀원 소개]()
+- [팀 컨벤션](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [브랜치 전략](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
 
 ## 프론트엔드
 
