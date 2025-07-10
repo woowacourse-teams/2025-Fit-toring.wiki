@@ -1,11 +1,11 @@
-# 🎨 스타일링 → Emotion/styled
+# 스타일링 → Emotion/styled
 
 <aside>
 💡 Emotion은 **컴포넌트 중심 개발에 최적화된 CSS-in-JS 라이브러리**로, 동적 스타일링과 스코프 격리, 활발한 생태계 덕분에 가장 적합한 선택이다.
 
 </aside>
 
-### 1️⃣ CSS-in-JS를 선택한 이유
+### CSS-in-JS를 선택한 이유
 
 - **CSS Preprocessor (SASS 등):** 컴포넌트 기반 개발에서 스타일과 로직이 분리되어 관리되는 문제가 여전히 존재
 - **CSS Modules:** 클래스 이름의 전역 충돌을 막아주지만, 여전히 `.module.css` 파일을 별도로 관리해야 하며, 동적인 스타일링에는 한계가 존재
@@ -17,7 +17,7 @@
 
 ---
 
-### 2️⃣ Emotion/styled를 선택한 이유
+### Emotion/styled를 선택한 이유
 
 1. **Styled Components의 사실상 지원 종료 및 Emotion으로의 통합 권고:**
 가장 중요한 부분입니다. Styled Components는 현재 개발이 활발하지 않으며, [공식적으로 Emotion으로의 전환을 권고](https://www.google.com/search?q=https://styled-components.com/docs/faqs%23should-i-use-styled-components-or-emotion)
