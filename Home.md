@@ -1,1 +1,1 @@
-Welcome to the 2025-Fit-toring wiki!
+<img src="https://i.ibb.co/chrT4K6q/fittoring-1-Photoroom.png" width="200" height="200"/>
