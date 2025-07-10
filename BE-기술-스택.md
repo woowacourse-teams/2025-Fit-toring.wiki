@@ -70,7 +70,7 @@
 - 풍부한 문서 및 **친숙한 문법**
 - AssertJ의 **가독성 높은 Fluent Assertion** 스타일 사용
 
-## **🪵 로깅: SLF4J + Logback**
+## **로깅: SLF4J + Logback**
 
 ### **선정 이유**
 
