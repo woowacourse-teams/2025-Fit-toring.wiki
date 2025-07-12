@@ -19,7 +19,7 @@
 | **List** | `<ul>` 태그를 사용할 때 권장되는 이름 | `<CommentList>`, `<MenuList>` |
 | **Item** | `<li>` 태그 또는 반복되는 요소에 사용되는 이름 | `<CommentItem>`, `<MenuItem>` |
 
-- export할 때 `import * as S from './Styled'` 로
+- 컴포넌트와 스타일을 코드를 같은 파일에 위치시키고 접두사 Styled 사용
 - 도메인 이름 붙이지 않기
 
 ```tsx
