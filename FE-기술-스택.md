@@ -29,6 +29,9 @@ Emotion은 `styled` API뿐만 아니라 `css` prop, `css` 함수, `Global` 컴�
 # 패키지 매니저 → npm
 <img width="1000" height="424" alt="스크린샷 2025-07-15 오후 9 32 11" src="https://github.com/user-attachments/assets/2ef57a5c-6728-432d-96c7-8f5b535d97ef" />
 
+- 사용하는 node 버전: v22.17.0
+- 사용하는 npm 버전: v10.9.2
+
 ### 1️⃣ npm
 
 - 장점: 직접 개발한 모듈뿐만 아니라 다른 사용자들이 만들어 놓은 다양한 모듈이 있기 때문에 이를 다운로드로 쉽게 사용할 수 있다는 특징. 또한 가장 방대한 커뮤니티 보유
