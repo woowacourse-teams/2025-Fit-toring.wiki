@@ -27,7 +27,7 @@ Emotion은 지속적으로 NPM 다운로드 수가 증가하고 있으며, 이�
 Emotion은 `styled` API뿐만 아니라 `css` prop, `css` 함수, `Global` 컴포넌트 등 다양한 스타일링 방식을 제공
 
 # 패키지 매니저 → npm
-<img width="1322" height="554" alt="스크린샷 2025-07-15 오후 9 32 11" src="https://github.com/user-attachments/assets/2ef57a5c-6728-432d-96c7-8f5b535d97ef" />
+<img width="1000" height="424" alt="스크린샷 2025-07-15 오후 9 32 11" src="https://github.com/user-attachments/assets/2ef57a5c-6728-432d-96c7-8f5b535d97ef" />
 
 ### 1️⃣ npm
 
