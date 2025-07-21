@@ -171,33 +171,37 @@ const [info, setInfo] = useState<Info>({
 
 ```markdown
 📁 src
-├── 📁 domain
-│   ├── 📁 cart
-│   │   ├── 📁 hooks
-│   │   ├── 📁 apis
-│   │   ├── 📁 components
+├── 📁 pages                            # pages
+│   ├── 📁 home                       # 홈 페이지
+│   │   ├── 📁 hooks                  # 커스텀 훅
+│   │   ├── 📁 apis                   # API 함수
+│   │   ├── 📁 components             # 컴포넌트 (대문자 시작)
 │   │   │   └── 📁 CartItem
-│   │   ├── 📁 pages
-│   │   └── 📁 utils
-│   ├── 📁 shoppingProduct
+│   │   └── 📁 utils                  # 유틸 함수
+│
+│   ├── 📁 booking # 상품 도메인
 │   │   ├── 📁 hooks
 │   │   ├── 📁 apis
 │   │   ├── 📁 components
-│   │   ├── 📁 pages
 │   │   └── 📁 utils
-│   └── 📁 common
+|   │   └── 📄 BookingPage.tsx
+│
+│   └── 📁 common                       # 각 도메인 내부 전용 공통 모듈
 │       ├── 📁 hooks
 │       ├── 📁 apis
 │       ├── 📁 components
 │       └── 📁 utils
-├── 📁 common
+│
+├── 📁 common                           # 전역 공통 모듈 (어디서나 사용 가능)
 │   ├── 📁 hooks
 │   ├── 📁 apis
-│   │   └── 📄 apiClient.ts
+│   │   └── 📄 apiClient.ts             # 공통 API 클라이언트
 │   ├── 📁 components
 │   └── 📁 utils
-├── 📄 main.tsx
+│
+├── 📄 main.tsx                         # 진입점
 └── ...
+
 ```
 
 - li 태그면 list (cardList)
