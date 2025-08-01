@@ -4,6 +4,7 @@
 - [기획서](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [팀 컨벤션](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [그라운드 룰](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+- [코드리뷰 가이드라인](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%EC%A2%8B%EC%9D%80-%ED%98%91%EC%97%85%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EB%AC%B8%ED%99%94)
 
 ## 프론트엔드
 
