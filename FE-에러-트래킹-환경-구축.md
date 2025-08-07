@@ -7,7 +7,7 @@ npm install --save @sentry/react
 ### 센트리 로그인
 
 - fittoring 구글 계정
-- [[핏토링 센트리 대시보드](https://fittoring.sentry.io/onboarding/setup-docs/)](https://fittoring.sentry.io/onboarding/setup-docs/)
+- [핏토링 센트리 대시보드](https://fittoring.sentry.io/onboarding/setup-docs/)
 
 ## Sentry.captureException 적용 기준
 
