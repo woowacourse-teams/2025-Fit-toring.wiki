@@ -12,7 +12,7 @@
 - [FE 코드 컨벤션](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%F0%9F%9B%A0%EF%B8%8F-FE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [FE 플랫폼, 환경 정의 및 이유 정리](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%ED%94%8C%EB%9E%AB%ED%8F%BC,-%ED%99%98%EA%B2%BD-%EC%A0%95%EC%9D%98-%EB%B0%8F-%EC%9D%B4%EC%9C%A0-%EC%A0%95%EB%A6%AC)
 - [FE 에러 트래킹 환경 구축](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/FE-%EC%97%90%EB%9F%AC-%ED%8A%B8%EB%9E%98%ED%82%B9-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
-
+- [FE 사용자 행동 모니터링 환경 구축](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/FE-%EC%82%AC%EC%9A%A9%EC%9E%90-%ED%96%89%EB%8F%99-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95)
 ## 백엔드
 
 - [BE 기술 스택](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/BE-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
