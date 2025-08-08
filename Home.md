@@ -6,6 +6,8 @@
 
 "핏토링"은 전문 트레이너와 운동 애호가들이 자신의 경험과 노하우를 공유하여, 사용자들이 합리적인 비용으로 1회성 온라인 피트니스 멘토링을 받을 수 있도록 돕는 서비스입니다.
 
+[업데이트 이력](https://github.com/woowacourse-teams/2025-Fit-toring/wiki/%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4%EB%B3%84-%EA%B8%B0%EB%8A%A5-%EB%B3%80%EA%B2%BD-%EC%9D%B4%EB%A0%A5)은 여기서 확인하실 수 있습니다.
+
 |Back end|Back end|Back end|Back end|Front end|Front end|Front end|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |<img src="https://avatars.githubusercontent.com/u/144249758?v=4" width="150" height="100"/>|<img src="https://avatars.githubusercontent.com/u/65019047?v=4" width="150" height="100"/>|<img src="https://avatars.githubusercontent.com/u/86940801?v=4" width="150" height="100"/>|<img src="https://avatars.githubusercontent.com/u/129609928?v=4" width="150" height="100"/>|<img src="https://avatars.githubusercontent.com/u/66080362?v=4" width="150" height="100"/>|<img src="https://avatars.githubusercontent.com/u/66900221?v=4" width="150" height="100"/>|<img src="https://avatars.githubusercontent.com/u/95863810?v=4" width="150" height="100"/>|
