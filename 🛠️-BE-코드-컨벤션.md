@@ -27,18 +27,17 @@ IntelliJ > Code Style > Java > `Class count to use ...`, `Names count to use ...
 
 ## 주석 작성
 
-- `TODO` 주석만 사용한다.
-- TODO는 이슈나 PR에 문서화가 불가능한 경우에만 작성한다.
+- Java 패키지에서 `TODO` 주석만 사용한다.
+- `TODO`는 이슈나 PR에 문서화가 불가능한 경우에만 작성한다.
 
 ## final 키워드 사용
 
 - 모든 사용 가능한 인스턴스 필드에 `final` 키워드를 붙인다. (엔티티는 예외로 한다)
-- 인스턴스 필드를 제외한 지역변수, 매개변수는 final 키워드를 필요할시 붙인다.
+- 인스턴스 필드를 제외한 지역변수, 매개변수는 final 키워드를 필요할 시 붙인다.
 
 ## 코드 포맷팅 (wootecoStyle)
 
 - 클래스 선언 후 첫 줄에 개행한다.
-- 클래스 마지막 줄에도 개행한다.
 - 메서드 체이닝 시 줄바꿈을 사용해 정렬한다.
 
     ```java
@@ -47,11 +46,6 @@ IntelliJ > Code Style > Java > `Class count to use ...`, `Names count to use ...
             .toList();
     ```
 
-## 원시값 포장
-
-- ID는 포장 객체로 감싼다.
-- 비밀번호도 포장 객체로 감싼다.
-
 ## DTO 네이밍
 
 - 컨트롤러 요청/응답 DTO는 `~Request`, `~Response`로 명명한다.
@@ -59,9 +53,9 @@ IntelliJ > Code Style > Java > `Class count to use ...`, `Names count to use ...
 
 ## 클래스 및 네이밍 전략
 
-- 클래스와 메서드는 카멜 케이스로 작성한다.
-- 상수는 대문자와 언더스코어를 사용한다.
-- 패키지는 모두 소문자로 작성한다.
+- 클래스와 메서드는 **카멜 케이스**로 작성한다.
+- 상수는 **대문자와 언더스코어**를 사용한다.
+- 패키지는 모두 **소문자**로 작성한다.
 - 조회 메서드 네이밍
   - get : 값을 찾지 못했을 때 반환 값이 없고 예외가 발생함. (필드 getter는 예외)
   - find : 값을 찾지 못했을 때에도 null 또는 빈 리스트 등의 반환값이 항상 존재하는 경우
@@ -86,7 +80,7 @@ IntelliJ > Code Style > Java > `Class count to use ...`, `Names count to use ...
 ## 어노테이션 정렬
 
 - 어노테이션은 중요한 순으로 클래스와 가깝게 배치한다.
-- 뒤섞지 않으며, 일관성을 유지한다.
+- 이미 작성된 어노테이션은 일관성을 유지한다.
 
 ## Repository 어노테이션
 
@@ -154,8 +148,9 @@ IntelliJ > Code Style > Java > `Class count to use ...`, `Names count to use ...
     }
     ```
 
-## 테스트 mock / DB 사용
+## 테스트
 
 - 테스트 코드에서 `data.sql`은 사용하지 않는다. 필요한 경우 팀과 논의 후 사용 여부를 결정한다.
 - 테스트 코드에서는 `Assertions.*`에 한해 `static import`를 허용한다.
 - 프로덕션 코드에서는 `static import`를 사용하지 않는다.
+- 여러 개의 테스트를 실행할 때 **Soft Assertions**을 사용한다.
