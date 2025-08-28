@@ -1,4 +1,4 @@
-# BE 기술 스택 및 개발 환경
+# 기술 스택
 
 ## **Java 21 (LTS)**
 
@@ -19,18 +19,17 @@
 
 - **풍부한 래퍼런스**
 
-## **Database: MySQL (운영용) + H2 (테스트용)**
+## **Database: MySQL (운영/테스트)**
 
-### **MySQL (운영용 DB)**
+### **MySQL (운영)**
 
 - **개발 친숙도 높음**: 대부분의 개발자들이 익숙하고, 학습 곡선이 낮음
 - **간단한 읽기/쓰기 트랜잭션에 최적화**
 - **관리 및 운영 편의성** (GUI: MySQL Workbench 등)
 
-### **H2 (테스트용 DB)**
+### **MySQL (테스트)**
 
-- **인메모리 기반의 경량 DB**로 테스트 시 빠른 실행 가능
-- Spring Boot와의 **호환성이 높고, 설정 간편**
+- 운영 환경과 동일한 환경을 구축하기 위해서 동일 버전의 DB 사용
 
 ## **ORM: Spring Data JPA**
 
@@ -43,18 +42,23 @@
 
 - Repository 인터페이스로 **반복적인 CRUD 자동화**
 - **영속성 컨텍스트 및 트랜잭션 관리** 부담 완화
-- Hibernate는 고려했으나, **생산성과 추상화 수준을 고려해 Spring Data JPA 채택**
+- Hibernate 고려했으나, **생산성과 추상화 수준을 고려해 Spring Data JPA 채택**
 
 ## **문서화**
 
 ### **현재**
 
-- 협업 문서 및 사양은 **Notion**을 활용
-- 팀원들에게 익숙한 Notion으로 먼저 정리하는 것이 빠른 문서화에 유리하다고 판단
+- **Spring REST Docs + Swagger** 사용
 
-### **추후 도입 예정**
+### **Spring REST Docs 도입 이유**
 
-- API 문서화 툴: Swagger or Spring REST Docs (팀 협의 후 결정 예정)
+- 기존 API 명세는 **Notion**을 활용
+- 수동이므로 API에 변경이 발생해도 문서가 빠르게 업데이트 되지 않아서 혼란 발생
+- 테스트 기반의 문서 자동화 도구 **Spring REST Docs** 도입
+
+### **Swagger 도입 이유**
+
+- 깔끔한 UI 반영을 위해 **Swagger 빌드 파일** 사용
 
 ## **테스트**
 
@@ -63,6 +67,7 @@
 - Spring Boot에서 기본 지원
 - 풍부한 문서 및 **친숙한 문법**
 - AssertJ의 **가독성 높은 Fluent Assertion** 스타일 사용
+- 여러 개의 테스트를 실행할 때는 SoftAssertions 사용
 
 ## **로깅: SLF4J + Logback**
 
