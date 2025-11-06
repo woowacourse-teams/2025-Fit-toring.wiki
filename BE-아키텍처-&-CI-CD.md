@@ -1,7 +1,7 @@
 # 인프라
 
 ## 백엔드 인프라 아키텍처
-<img width="1000" height="580" alt="image" src="https://github.com/user-attachments/assets/ee54e204-2c6d-4344-b48a-837b4a2d7b85" />
+<img width="1000" height="550" alt="image" src="https://github.com/user-attachments/assets/ee54e204-2c6d-4344-b48a-837b4a2d7b85" />
 
 ### 전체 구조 개요
 
