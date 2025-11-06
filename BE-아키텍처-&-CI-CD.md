@@ -50,6 +50,11 @@
 
 ### Continuous Deployment
 
+1. 배포 브랜치에 병합 → CodePipeline 실행
+2. CodeBuild 실행 : API 문서 생성, 전체 프로젝트 빌드, DockerHub에 빌드 파일 및 이미지 변수 업로드
+3. CodeDeploy 실행 : ASG 활용한 Blue/Green 배포 수행
+
+<img width="1180" height="326" alt="image" src="https://github.com/user-attachments/assets/a9cd0036-3c67-4fdd-9ae0-76528211b168" />
 
 </div>
 </details>
