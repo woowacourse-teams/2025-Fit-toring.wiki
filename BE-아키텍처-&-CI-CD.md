@@ -76,9 +76,9 @@
 
 ---
 
-## N차 데모 아키텍처 버전
+### N차 데모 아키텍처 버전
 
-### 6차 데모 아키텍처
+**6차 데모 아키텍처**
 <details>
 <summary>2025.11.06</summary>
 <div markdown="1">
@@ -88,7 +88,7 @@
 </div>
 </details>
 
-### 4차 데모 아키텍처
+**4차 데모 아키텍처**
 <details>
 <summary>2025.08.29</summary>
 <div markdown="1">
@@ -99,7 +99,7 @@
 </div>
 </details>
 
-### 3차 데모 아키텍처
+**3차 데모 아키텍처**
 <details>
 <summary>2025.08.08</summary>
 <div markdown="1">
