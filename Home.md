@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.ibb.co/ZzWfDdnn/Chat-GPT-Image-Jul-10-2025-08-01-14-PM-Photoroom.png" width="400" height="420"/>
+<img width="400" height="420" alt="핏토링 로고 ver2" src="https://github.com/user-attachments/assets/9a68b748-b391-4de2-b5b1-80a64ff383c1" />
 </p>
 
 ## 핏토링 소개
