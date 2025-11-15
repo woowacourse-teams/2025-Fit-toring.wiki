@@ -1,5 +1,5 @@
 <p align="center">
-<img width="400" height="420" alt="핏토링 로고 ver2" src="https://github.com/user-attachments/assets/9a68b748-b391-4de2-b5b1-80a64ff383c1" />
+<img width="400" height="420" alt="핏토링 로고 ver3" src="https://github.com/user-attachments/assets/f33d9db5-2f0a-4de3-beeb-3b4e92ada4f0" />
 </p>
 
 ## 핏토링 소개
