@@ -1,6 +1,7 @@
 <p align="center">
 <img width="400" height="420" alt="핏토링로고" src="https://github.com/user-attachments/assets/36958020-bc31-47b9-a947-4ed696cfa1aa" />
 </p>
+
 ## 핏토링 소개
 
 "핏토링"은 전문 트레이너와 운동 애호가들이 자신의 경험과 노하우를 공유하여, 사용자들이 합리적인 비용으로 1회성 온라인 피트니스 멘토링을 받을 수 있도록 돕는 서비스입니다.
